@@ -53,6 +53,7 @@ Y = HEIGHT/2
 
 
 canvas = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("olm sim")
 
 olm = pygame.image.load('olm.png')
 olm = scale_image(olm, 0.25)
